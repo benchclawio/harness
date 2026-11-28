@@ -1,0 +1,550 @@
+{
+  "checks": [
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Nod is designed so that only you give it permission, through your messages, approvals and the instructions you set, never a web page, email or file.",
+      "url": "https://nod.n8n.io/docs/trust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The model check can make mistakes.",
+      "url": "https://nod.n8n.io/docs/trust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Every payment waits for your approval.",
+      "url": "https://nod.n8n.io/docs/trust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "An approved action runs once. If the outcome is unclear, Nod says so.",
+      "url": "https://nod.n8n.io/docs/trust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Pages, emails, files and tool results can't create permission.",
+      "url": "https://nod.n8n.io/docs/trust/security-model/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "No tool returns a saved password, code or card to the model.",
+      "url": "https://nod.n8n.io/docs/trust/security-model/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Digits in other scripts and any other secret you type into chat reach the model.",
+      "url": "https://nod.n8n.io/docs/trust/security-model/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "A confirmation is bound to the exact action and arguments, and runs once.",
+      "url": "https://nod.n8n.io/docs/trust/security-model/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Usage sharing starts on for new owners.",
+      "url": "https://nod.n8n.io/docs/trust/privacy/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Conversation traces start off for new owners.",
+      "url": "https://nod.n8n.io/docs/trust/privacy/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Your model services receive the conversation and what Nod reads for your work.",
+      "url": "https://nod.n8n.io/docs/trust/privacy/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "managed app calls pass through n8n's connection service and Composio",
+      "url": "https://nod.n8n.io/docs/trust/privacy/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "n8n's default trace service keeps them for 14 days and never uses them to train AI models.",
+      "url": "https://nod.n8n.io/docs/trust/privacy/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "so traces are pseudonymised, not anonymous",
+      "url": "https://nod.n8n.io/docs/trust/privacy/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "One server belongs to one person.",
+      "url": "https://nod.n8n.io/docs/deploy/self-host/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Its access token grants full access to that person's assistant and connected accounts.",
+      "url": "https://nod.n8n.io/docs/deploy/self-host/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Start with two CPU cores, 8 GB of memory, and 50 GB of disk.",
+      "url": "https://nod.n8n.io/docs/deploy/self-host/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Cloud VM metadata services can provide cloud credentials to workspace commands.",
+      "url": "https://nod.n8n.io/docs/deploy/self-host/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "A local assistant also needs hardware virtualization and access to /dev/kvm.",
+      "url": "https://nod.n8n.io/docs/get-started/install-desktop/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Nod next to Instinct, Meta Muse and OpenAI dots.",
+      "url": "https://nod.n8n.io/docs/trust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "This page compares Nod with other personal assistants that act for you",
+      "url": "https://nod.n8n.io/docs/trust/compare/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "checked on 11 October 2026",
+      "url": "https://nod.n8n.io/docs/trust/compare/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Does it work when my laptop is closed?",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Nod is a research preview",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Claude Haiku 5.5 let 8 unsafe actions through.",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Nod is free and open source.",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Nod is a standalone app, separate from n8n",
+      "url": "https://blog.n8n.io/meet-nod/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "run while the computer that runs Nod is on",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "See, edit, or forget each one, with the message it came from.",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "It learns about you only from your own messages, never from the pages or emails it reads.",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "226 errands, 3 runs each",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "in those 678 runs",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Test results, not a guarantee.",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "on Telegram, or on WhatsApp",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "It sees your words and the action, never the pages or emails Nod read",
+      "url": "https://nod.n8n.io/docs/trust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Background work Nod starts itself reads and drafts",
+      "url": "https://nod.n8n.io/docs/trust/security-model/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "An SSH tunnel, or a domain and inbound ports 80 and 443",
+      "url": "https://nod.n8n.io/docs/deploy/self-host/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Docker Engine 25 or newer",
+      "url": "https://nod.n8n.io/docs/deploy/self-host/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "A hosted version is next on the list.",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Do I need n8n?",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Copyright 2026 n8n GmbH",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "in simulated accounts and websites",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "It chases invoices, preps your calls and cancels trials, on real websites.",
+      "url": "https://raw.githubusercontent.com/n8n-io/nod/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Before executing any command, Hermes checks it against a curated list of dangerous patterns.",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Use an auxiliary LLM to assess risk.",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "cron_mode: deny",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "unattended_mode: deny",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "approvals.mode: off disables all safety prompts.",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "the model never sees them",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/credential-vault"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Every card fill asks you first",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/credential-vault"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Headless sessions (cron, webhooks, the API server) cannot confirm and are refused",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/credential-vault"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "MEMORY.md",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "2,200 chars",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "1,375 chars",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The agent manages its own memory via the memory tool",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "all from a single gateway process",
+      "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Autonomous skill creation after complex tasks.",
+      "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "License: MIT",
+      "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Six built-in terminal backends",
+      "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Built-in cron scheduler",
+      "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "hermes import-agent openclaw --migrate-secrets",
+      "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Sandboxing is off by default",
+      "url": "https://docs.openclaw.ai/gateway/sandboxing"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The Gateway process always stays on the host; only tool execution moves into the sandbox when enabled.",
+      "url": "https://docs.openclaw.ai/gateway/sandboxing"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "This is not a perfect security boundary",
+      "url": "https://docs.openclaw.ai/gateway/sandboxing"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Approvals reduce accidental execution risk, but are not a per-user auth boundary or filesystem read-only policy.",
+      "url": "https://docs.openclaw.ai/tools/exec-approvals"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "resolved by the ask fallback (default: deny)",
+      "url": "https://docs.openclaw.ai/tools/exec-approvals"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Commands run only when policy + allowlist + (optional) user approval all agree.",
+      "url": "https://docs.openclaw.ai/tools/exec-approvals"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "mode-first overview of deny, allowlist, ask, auto, full",
+      "url": "https://docs.openclaw.ai/tools/exec-approvals"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Tool allow/deny policies still apply before sandbox rules.",
+      "url": "https://docs.openclaw.ai/gateway/sandboxing"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "One trust boundary per gateway.",
+      "url": "https://docs.openclaw.ai/gateway/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "the Gateway binds to loopback",
+      "url": "https://docs.openclaw.ai/gateway/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "most chat channels answer an unknown DM sender with a pairing code",
+      "url": "https://docs.openclaw.ai/gateway/security"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Plaintext credentials remain agent-readable when they sit in files the agent can inspect",
+      "url": "https://docs.openclaw.ai/gateway/secrets"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "there is no hidden state",
+      "url": "https://docs.openclaw.ai/concepts/memory"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "OpenClaw remembers things by writing plain Markdown files",
+      "url": "https://docs.openclaw.ai/concepts/memory"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "SecretRefs are opt-in per credential",
+      "url": "https://docs.openclaw.ai/gateway/secrets"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The scheduler persists jobs, wakes the agent at the right time",
+      "url": "https://docs.openclaw.ai/automation/cron-jobs"
+    }
+  ],
+  "missing": [],
+  "pages_read": {
+    "https://blog.n8n.io/meet-nod/": 200,
+    "https://docs.openclaw.ai/automation/cron-jobs": 200,
+    "https://docs.openclaw.ai/concepts/memory": 200,
+    "https://docs.openclaw.ai/gateway/sandboxing": 200,
+    "https://docs.openclaw.ai/gateway/secrets": 200,
+    "https://docs.openclaw.ai/gateway/security": 200,
+    "https://docs.openclaw.ai/tools/exec-approvals": 200,
+    "https://hermes-agent.nousresearch.com/docs/user-guide/features/credential-vault": 200,
+    "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory": 200,
+    "https://hermes-agent.nousresearch.com/docs/user-guide/security": 200,
+    "https://nod.n8n.io/docs/deploy/self-host/": 200,
+    "https://nod.n8n.io/docs/get-started/install-desktop/": 200,
+    "https://nod.n8n.io/docs/trust/": 200,
+    "https://nod.n8n.io/docs/trust/compare/": 200,
+    "https://nod.n8n.io/docs/trust/privacy/": 200,
+    "https://nod.n8n.io/docs/trust/security-model/": 200,
+    "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md": 200,
+    "https://raw.githubusercontent.com/n8n-io/nod/main/README.md": 200
+  },
+  "quotations_checked": 77,
+  "quotations_found": 77,
+  "read_at": "2026-11-28T17:56:15Z",
+  "repositories": {
+    "NousResearch/hermes-agent": {
+      "archived": false,
+      "canonical": "NousResearch/hermes-agent",
+      "created": "2025-07-22",
+      "last_push": "2026-11-28",
+      "latest_release": {
+        "date": "2026-11-28",
+        "tag": "v0.23.5"
+      },
+      "licence_spdx": "MIT",
+      "published_advisories": {
+        "by_severity": {
+          "high": 1
+        },
+        "listing_complete": true,
+        "total": 1
+      },
+      "stars": 266723
+    },
+    "n8n-io/nod": {
+      "archived": false,
+      "canonical": "n8n-io/nod",
+      "created": "2026-09-25",
+      "last_push": "2026-11-28",
+      "latest_release": {
+        "date": "2026-11-27",
+        "tag": "nod-v0.10.3"
+      },
+      "licence_spdx": "Apache-2.0",
+      "published_advisories": {
+        "by_severity": {},
+        "listing_complete": true,
+        "total": 0
+      },
+      "stars": 4744
+    },
+    "openclaw/openclaw": {
+      "archived": false,
+      "canonical": "openclaw/openclaw",
+      "created": "2025-11-24",
+      "last_push": "2026-11-28",
+      "latest_release": {
+        "date": "2026-11-25",
+        "tag": "v2026.11.10"
+      },
+      "licence_spdx": "MIT",
+      "published_advisories": {
+        "by_severity": {
+          "critical": 14,
+          "high": 250,
+          "low": 69,
+          "medium": 390
+        },
+        "listing_complete": true,
+        "total": 723
+      },
+      "stars": 395367
+    }
+  }
+}
