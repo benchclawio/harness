@@ -1,0 +1,344 @@
+{
+  "checks": [
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The tool relies on configurable rules and the model itself to respect scope and avoid destructive actions; there is no hard technical enforcement.",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The publicly available versions are now independent forks rather than an official upstream release.",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "ARTEX does not include its own AI model; it integrates with external LLM providers",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Integrations and capabilities may differ between forks.",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Retain all findings, including non-severe ones, in the remediation cycle",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Sanitise error responses from internet-facing devices",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Implement Multi-Factor Authentication (MFA) across all critical systems and services",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Identify internet-exposed IT assets and limit internet exposure to only those assets that require it.",
+      "url": "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "ARTEX was taken down by its creator Autumn-27 on October 8.",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The malicious exploitation of this tool runs entirely counter to its original intent",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "There are now over 12,000 repositories, with several hundred unique forks containing lineage from the original repository.",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "ARTEX and its forks make up over 60% of currently known AI penetration testing orchestrators.",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Daily requests of AI penetration testing (pentesting) and exploitation tools has grown by 30x since October 1.",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we have seen over 50 framework families attempt to scan Cloudflare customers globally",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We are currently tracking 50+ AI LLM agents.",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Each is extremely popular (1k+ GitHub stars) and fully autonomous.",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "LuaN1aoAgent",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Decepticon",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Cairn",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "PentestGPT-Agent",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Attackers repeatedly compromised static, non-expiring tokens running inside CI/CD pipelines",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Implement a Web Application Firewall (WAF) with advanced rules such as rate limits.",
+      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "removed the GitHub repository in October 2026",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "made the repository unavailable on October 8, 2026",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "a commercial version (ARTEX PRO)",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Since at least August 2026",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "some intrusions progressing from initial targeting to privileged access in under three hours",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "approximately 67,000 individuals",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "more than 2,250 downstream tenants",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "over 1,600 publicly exposed ARTEX console instances",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "ARTEX does not include its own",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Move enterprise applications behind Zero Trust access solutions to eliminate external exposure where feasible.",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Inventory all internet-facing applications",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Avoid returning detailed stack traces",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Notable campaigns include financially motivated attacks against South Korean financial institutions",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "a supply chain compromise affecting ConnectWise Cloud Backup customers",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "attempted sign-ins to more than 2,250 downstream tenants",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Following public disclosure of malicious usage, the original ARTEX developer removed the GitHub repository in October 2026.",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "rate limits",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "every autonomous action passes through scope rules, approval gates and budgets",
+      "url": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "self-hosted, LLM-driven penetration testing platform",
+      "url": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "ARTEX does not introduce new attack techniques; it uses common, pre-existing penetration testing tools and techniques.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The most reliable and durable signal of ARTEX activity is behavioral",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Since its release in July 2026, the AI-powered penetration testing framework ARTEX has been abused by many threat actors",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "enforce phishing-resistant MFA for administrators",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Enable automatic attack disruption to contain compromised assets",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "ARTEX is an AI-enabled penetration testing framework developed under the pseudonym Autumn-27 and published on GitHub in July 2026.",
+      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Talos found more than 700 instances of currently reachable PentAGI instances on the internet.",
+      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Some, like Hephaestus, are command line tools which can be deployed with a single script on a VPS and are completely controllable via Telegram.",
+      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "HexStrike AI integrates with many different clients like Claude Code, VS Code, or any other client that supports MCP.",
+      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "treat tool signatures as leads, not the sole detection method",
+      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Protect exposed secrets: Scan public code repositories for credentials and API keys; revoke and rotate any exposed secrets immediately.",
+      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Prepare for fast containment",
+      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    }
+  ],
+  "community_repository": {
+    "archived": false,
+    "created": "2026-10-08",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "full_name": "BaaRai/ARTEX",
+    "is_github_fork": false,
+    "last_push": "2026-12-01",
+    "licence_spdx": "AGPL-3.0",
+    "stars": 28223
+  },
+  "missing": [],
+  "pages_read": {
+    "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators": 200,
+    "https://blog.talosintelligence.com/artex-and-beyond/": 200,
+    "https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex": 200,
+    "https://raw.githubusercontent.com/BaaRai/ARTEX/main/README.md": 200,
+    "https://www.ic3.gov/CSA/2026/261113.pdf": 200,
+    "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/": 200
+  },
+  "quotations_checked": 53,
+  "quotations_found": 53,
+  "read_at": "2026-12-01T19:09:44Z"
+}
