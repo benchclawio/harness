@@ -1,0 +1,671 @@
+{
+  "benchmark_rows": [
+    {
+      "benchmark": "AI SWE",
+      "best_other": "Inkling 2 Small",
+      "best_other_value": 51.3,
+      "bold_model": "Ergo",
+      "ergo": 65.4,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": 6.8,
+      "ergo_rank_of_8": 1,
+      "kimi": 58.6,
+      "kind": "internal"
+    },
+    {
+      "benchmark": "Ultra Long Horizon",
+      "best_other": "GLM 5.3",
+      "best_other_value": 9.7,
+      "bold_model": "Ergo",
+      "ergo": 20.5,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": 7.4,
+      "ergo_rank_of_8": 1,
+      "kimi": 13.1,
+      "kind": "internal"
+    },
+    {
+      "benchmark": "Code Quality",
+      "best_other": "Inkling 2 Small",
+      "best_other_value": 26.6,
+      "bold_model": "Ergo",
+      "ergo": 32.1,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": 4.0,
+      "ergo_rank_of_8": 1,
+      "kimi": 28.1,
+      "kind": "internal"
+    },
+    {
+      "benchmark": "DeepSWE",
+      "best_other": "GLM 5.3",
+      "best_other_value": 69.5,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 74.2,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": -3.7,
+      "ergo_rank_of_8": 2,
+      "kimi": 77.9,
+      "kind": "public, coding"
+    },
+    {
+      "benchmark": "FrontierSWE v2",
+      "best_other": "GLM 5.3",
+      "best_other_value": 30.2,
+      "bold_model": "Ergo",
+      "ergo": 31.5,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": 2.2,
+      "ergo_rank_of_8": 1,
+      "kimi": 29.3,
+      "kind": "public, coding"
+    },
+    {
+      "benchmark": "Terminal-Bench 4.0",
+      "best_other": "GLM 5.3",
+      "best_other_value": 36.9,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 46.2,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": -17.1,
+      "ergo_rank_of_8": 2,
+      "kimi": 63.3,
+      "kind": "public, coding"
+    },
+    {
+      "benchmark": "ProgramBench",
+      "best_other": "GLM 5.3",
+      "best_other_value": 14.8,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 23.5,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": -0.6,
+      "ergo_rank_of_8": 2,
+      "kimi": 24.1,
+      "kind": "public, coding"
+    },
+    {
+      "benchmark": "Terminal-Bench Science 0.1",
+      "best_other": "GLM 5.3",
+      "best_other_value": 5.7,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 21.3,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": -14.4,
+      "ergo_rank_of_8": 2,
+      "kimi": 35.7,
+      "kind": "public, other"
+    },
+    {
+      "benchmark": "FrontierML",
+      "best_other": "GLM 5.3",
+      "best_other_value": 19.6,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 24.5,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": -5.1,
+      "ergo_rank_of_8": 2,
+      "kimi": 29.6,
+      "kind": "public, other"
+    },
+    {
+      "benchmark": "AutomationBench-AA",
+      "best_other": "GLM 5.3",
+      "best_other_value": 62.2,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 70.0,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": true,
+      "ergo_minus_kimi": -3.3,
+      "ergo_rank_of_8": 2,
+      "kimi": 73.3,
+      "kind": "public, other"
+    },
+    {
+      "benchmark": "GDPval-AA 1.0",
+      "best_other": "Inkling 2 Small",
+      "best_other_value": 88.4,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 86.2,
+      "ergo_ahead_of_all_but_kimi": false,
+      "ergo_cell_is_dagger": false,
+      "ergo_minus_kimi": -2.8,
+      "ergo_rank_of_8": 6,
+      "kimi": 89.0,
+      "kind": "public, other"
+    },
+    {
+      "benchmark": "Briefcase-AA 1.1",
+      "best_other": "Inkling 2 Small",
+      "best_other_value": 1527.0,
+      "bold_model": "Kimi K3.1 Pro",
+      "ergo": 1615.0,
+      "ergo_ahead_of_all_but_kimi": true,
+      "ergo_cell_is_dagger": true,
+      "ergo_minus_kimi": -57.0,
+      "ergo_rank_of_8": 2,
+      "kimi": 1672.0,
+      "kind": "public, other"
+    }
+  ],
+  "benchmark_summary": {
+    "biggest_ergo_deficit_to_kimi_excluding_elo": [
+      -17.1,
+      "Terminal-Bench 4.0"
+    ],
+    "coding_rows": 7,
+    "coding_rows_ergo_ahead_of_all_but_kimi": 7,
+    "coding_rows_ergo_first": [
+      "AI SWE",
+      "Ultra Long Horizon",
+      "Code Quality",
+      "FrontierSWE v2"
+    ],
+    "coding_rows_ergo_second": [
+      "DeepSWE",
+      "Terminal-Bench 4.0",
+      "ProgramBench"
+    ],
+    "ergo_bold_rows": [
+      "AI SWE",
+      "Ultra Long Horizon",
+      "Code Quality",
+      "FrontierSWE v2"
+    ],
+    "ergo_cells_marked_independent": [
+      "AutomationBench-AA",
+      "Briefcase-AA 1.1"
+    ],
+    "ergo_first_rows": [
+      "AI SWE",
+      "Ultra Long Horizon",
+      "Code Quality",
+      "FrontierSWE v2"
+    ],
+    "ergo_leads_over_kimi": {
+      "AI SWE": 6.8,
+      "Code Quality": 4.0,
+      "FrontierSWE v2": 2.2,
+      "Ultra Long Horizon": 7.4
+    },
+    "gdpval_models_ahead_of_ergo": [
+      "Kimi K3.1 Pro",
+      "GLM 5.3",
+      "Mistral Large 4",
+      "Muse Spark Open",
+      "Inkling 2 Small"
+    ],
+    "internal_rows_ergo_first": 3,
+    "kimi_bold_rows": [
+      "DeepSWE",
+      "Terminal-Bench 4.0",
+      "ProgramBench",
+      "Terminal-Bench Science 0.1",
+      "FrontierML",
+      "AutomationBench-AA",
+      "GDPval-AA 1.0",
+      "Briefcase-AA 1.1"
+    ],
+    "models": [
+      "Ergo",
+      "Kimi K3.1 Pro",
+      "GLM 5.3",
+      "Mistral Large 4",
+      "Muse Spark Open",
+      "Beam",
+      "Inkling 2 Small",
+      "Nemotron 3 Ultra"
+    ],
+    "nemotron_zero_rows": [
+      "Ultra Long Horizon",
+      "Terminal-Bench 4.0",
+      "ProgramBench",
+      "FrontierML"
+    ],
+    "public_coding_rows_ergo_first": [
+      "FrontierSWE v2"
+    ],
+    "public_coding_rows_kimi_ahead": [
+      "DeepSWE",
+      "Terminal-Bench 4.0",
+      "ProgramBench"
+    ],
+    "rows": 12
+  },
+  "benchmark_table_markdown": [
+    "| AI SWE (pass@1) | internal | 65.4 | 58.6 | Inkling 2 Small 51.3 | 1 of 8 |",
+    "| Ultra Long Horizon (pass@1) | internal | 20.5 | 13.1 | GLM 5.3 9.7 | 1 of 8 |",
+    "| Code Quality (Rubric score) | internal | 32.1 | 28.1 | Inkling 2 Small 26.6 | 1 of 8 |",
+    "| DeepSWE (pass@1) | public, coding | 74.2 | 77.9 | GLM 5.3 69.5 | 2 of 8 |",
+    "| FrontierSWE v2 (Score) | public, coding | 31.5 | 29.3 | GLM 5.3 30.2† | 1 of 8 |",
+    "| Terminal-Bench 4.0 (pass@1) | public, coding | 46.2 | 63.3 | GLM 5.3 36.9 | 2 of 8 |",
+    "| ProgramBench (Almost resolved) | public, coding | 23.5 | 24.1 | GLM 5.3 14.8 | 2 of 8 |",
+    "| Terminal-Bench Science 0.1 (pass@1) | public, other | 21.3 | 35.7 | GLM 5.3 5.7† | 2 of 8 |",
+    "| FrontierML (Score) | public, other | 24.5 | 29.6† | GLM 5.3 19.6† | 2 of 8 |",
+    "| AutomationBench-AA (AA score) | public, other | 70.0† | 73.3† | GLM 5.3 62.2† | 2 of 8 |",
+    "| GDPval-AA 1.0 (Weighted score) | public, other | 86.2 | 89.0 | Inkling 2 Small 88.4 | 6 of 8 |",
+    "| Briefcase-AA 1.1 (Elo) | public, other | 1615† | 1672† | Inkling 2 Small 1527† | 2 of 8 |"
+  ],
+  "checks": [
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Ergo is available on Amazon Bedrock at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, at over 400 output tokens per second.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Zero data retention: Amazon does not store your prompts or outputs, and never uses them to train models.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "SGLang and vLLM support Ergo from day one.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "please use the BF16 checkpoint",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Turbo mode reaches 2,200 and is available in limited preview, with pricing to be announced later.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Text only: Amazon Ergo cannot read images, screenshots, or diagrams in this release.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Fixed reasoning effort: Amazon Ergo always reasons",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Trails the strongest closed models, so for long-running agentic work we recommend letting the agent test and verify its own changes.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Narrower focus: We focused this release on coding and agentic work, so expect lower relative scores on general knowledge and scientific reasoning benchmarks.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Review its changes before you merge them, especially in production systems.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "an agent that can run commands can also delete files or expose credentials.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Ergo is trained to be resistant to malicious instructions planted in the content it reads.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "our upcoming Frontier Model Safety Report",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "† Result from an independently run public leaderboard. Unmarked cells: our runs.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Developer Amazon Frontier Model Research (FMR)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Architecture Mixture-of-experts transformer",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Parameters 1.1T total, 55B active per token",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Context window 1M tokens",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Maximum output 128K tokens",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "License Amazon Ergo Open-Weights License",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Release date December 1, 2026",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "256 routed (8 active per token) + 1 shared",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Knowledge cutoff June 2026",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "| MXFP4 | Amazon-FMR/Ergo | 626 GB |",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "| MXFP8 | Amazon-FMR/Ergo-mxfp8 | 1.17 TB |",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "| BF16 | Amazon-FMR/Ergo-bf16 | 2.22 TB |",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "to use, run, deploy, copy, fine-tune or otherwise modify, merge, publish, distribute, sublicense, and/or sell copies of the Model",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "the aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Licensee must enter into a separate written agreement with Amazon before offering the Model or any customized versions as part of that Model as a Service business.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Licensee's use of the Model as a component to power features of the Licensee's own product or service that is not part of a Model as a Service business.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Licensee must not use, or facilitate others to use, Amazon Ergo to attempt to reverse engineer or reconstruct the data used to train Amazon Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon Ergo is not intended for individuals under the age of 18.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "is not intended, designed, or validated for any use classified as high-risk under Article 6 of the EU AI Act.",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "to intentionally circumvent safety measures or model alignment",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "to violate the security, integrity, or availability of any user, network, computer or communications system",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Among U.S. open weight models, Ergo ranks first on all seven coding benchmarks.",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Among all open weight models we compared, it ranks first on four of those seven benchmarks.",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon Bedrock also provides intellectual property indemnification for model outputs.",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "You can use it in agentic tools such as Claude Code, Codex, Kiro, and OpenCode while running inference on Amazon Bedrock.",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon Ergo delivers a low cost per task among models in its intelligence tier",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Fine-tune Amazon Ergo with your data on SageMaker AI",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "In Turbo mode, available in limited preview, Ergo generates 2,200 output tokens per second.",
+      "url": "https://aws.amazon.com/products/ergo/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work.",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Published: December 01, 2026",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "It ranks first among U.S. open-weights models on all seven coding benchmarks we report, and first or second among all the open-weights models we compare against.",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon Ergo is amongst the leading models in intelligence, but somewhat expensive compared to other open weights models with more than 150B parameters.",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon Ergo scores 38 on the Artificial Analysis Intelligence Index, placing it well above average among other open weights models with more than 150B parameters (median: 24).",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "it generated 171M tokens, which is very verbose in comparison to the median of 106M.",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Pricing for Amazon Ergo is $1.00 per 1M input tokens (somewhat expensive, median: $0.51) and $3.00 per 1M output tokens (somewhat expensive, median: $1.84).",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "On average, it costs $1.67 per task to evaluate Amazon Ergo on the Intelligence Index.",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "At 7.9 minutes per Intelligence Index task, Amazon Ergo is quicker than average compared with the median of 14.6 minutes for comparable models (lower is better).",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "297 tok/s",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "16.19s",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "But it's a little unclear how easy that will be to do at first.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Ergo has, perhaps unsurprisingly, been optimized to run on Amazon's homegrown chips and AI systems.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "run on AWS's homegrown Trainium3 chip",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "there are cases where the time per task and cost per task are the main objective",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "AWS chips vice president Ron Diamant",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+  ],
+  "huggingface_api": {
+    "created": "2026-11-23",
+    "downloads": 10312,
+    "gated": false,
+    "last_modified": "2026-12-04T03:30",
+    "license_tag": "other",
+    "likes": 2087,
+    "pipeline_tag": "text-generation"
+  },
+  "missing": [],
+  "pages_read": {
+    "https://artificialanalysis.ai/models/amazon-ergo": 200,
+    "https://aws.amazon.com/products/ergo/": 200,
+    "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md": 200,
+    "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md": 200,
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 200,
+    "https://www.aboutamazon.com/amazon-ergo": 200
+  },
+  "quotations_checked": 65,
+  "quotations_found": 65,
+  "read_at": "2026-12-04T07:29:52Z"
+}
