@@ -1,0 +1,649 @@
+{
+  "checks": [
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive is a new interface for your computer that turns words into actions.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "You can access Skydive through the ChatGPT desktop app for macOS.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "over 10× faster than ChatGPT's existing computer use capabilities",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "recent advancements in computer use speed, accuracy, and alignment from the GPT-6 model family",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We're working to bring it to Pro users in these areas, and to Windows, soon.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive will pull from your existing ChatGPT and Codex usage limits when taking an action or while it's listening",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Pro 100: 5 hours/week",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Pro 200: 10 hours/week",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Pro 500 (Default): 25 hours/week",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Pro 500 (Fastest): 2.7 hours/week",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Business Premium: 5 hours/week",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive's response time is 17× faster on our Default tier, or 26× faster on our Fastest tier",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "compared to using the same model with existing ChatGPT computer use (GPT-6.1 Terra on the Fast tier)",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we evaluated it on OSWorld 2.1, a benchmark that asks AI to complete tasks in desktop software",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "While accuracy was similar to that of the same model (GPT-6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "meaning it completed these tasks over 5× faster",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "the reported median human time is 1.6 hours per task",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The images, videos, and audio from the Skydive app are never stored or retained.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive's actions if our safety checks flag a concern.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive will always prioritize user inputs over agent inputs",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "You can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "see what's on your screen and click, type, and navigate through your apps on your desktop",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "your voice goes straight into the model as a stream of audio tokens",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we tested how quickly the model can see new information and click based on what it sees",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "will often start working on the first step of a task while you're still describing the full request",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive still has to wait for apps and websites to respond just as you do.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Use the ChatGPT desktop app for Mac or Windows.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "On a Mac, you need macOS 26 or later to use Skydive.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "To change your settings later, open the Skydive menu on the Windows taskbar and select Settings.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "During the holiday promotion, eligible customers can try Skydive for free for up to 60 minutes each week at Default speed.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If you don't upgrade, you'll lose access to Skydive on January 2, 2027, at 10 a.m. PT, even if you have minutes left.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "you can try Skydive for free for up to one hour each week at Default speed until January 2, 2027, at 10 a.m. PT",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "This promo will be rolling out to eligible users over the course of the day on December 18, 2026.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If you have ChatGPT Plus, you can try Skydive outside the European Economic Area (EEA), the United Kingdom, and Switzerland.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If you have a Standard seat in ChatGPT Business, you can try Skydive anywhere ChatGPT Business is available.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If you're eligible, you get access automatically. You don't need to sign up, make a purchase, or click the offer to use your free hour.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Your free hour is separate from your regular Codex usage and doesn't count toward your Codex limits.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Your first week starts when you first use Skydive. Your free hour resets every seven days until the promo ends.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If you start less than seven days before the promo ends, you won't get a second free hour.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If you don't upgrade, you'll stay on your current plan and lose access to Skydive, even if you have minutes left.",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "you can upgrade from ChatGPT Plus to Pro where Skydive is available",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Pro 100, Pro 200, and Pro 500 include Skydive except in the European Economic Area (EEA), the United Kingdom, and Switzerland.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If you have a Premium seat in ChatGPT Business, you can use Skydive anywhere ChatGPT is available",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive shares your included usage with ChatGPT Work and Codex.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Background listening counts even when you're not speaking.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The first time Skydive sees you've used 50% or more of your 5-hour or weekly allowance, it pauses your task, stops listening, and asks if you want to continue.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "At Default speed, you use 50 credits per minute.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "5 minutes of paid usage costs 250 credits at Default or 2,500 credits at Fastest (Pro 500 only).",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If Automatic reload is on, ChatGPT charges the workspace's payment method to add credits when the balance falls below the minimum. Continued use can trigger multiple purchases.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If they leave the limit blank, there's no monthly cap on automatic purchases.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Moving your mouse or typing can pause Skydive, but some actions may continue.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The Skydive app can only see what you can see on your computer screen at any given moment",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We do not retain any video or audio data from the Skydive app, and we do not train on any data from the Skydive app.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "If the Skydive app opens a chat in ChatGPT or Codex, that conversation is still subject to the same training settings as regular ChatGPT.",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The ChatGPT desktop app supports Skydive on macOS 26 or later and on Windows 10 version 2004 (build 19041) or later, including Windows 11.",
+      "url": "https://learn.chatgpt.com/docs/features/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Fastest is available only on Pro 500.",
+      "url": "https://learn.chatgpt.com/docs/features/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "On Windows, you might not see the button until the rollout reaches your account.",
+      "url": "https://learn.chatgpt.com/docs/features/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Time spent listening in the background counts toward your usage, even when you're silent.",
+      "url": "https://learn.chatgpt.com/docs/features/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "In voice mode, Skydive sees live video of your screen and hears audio from your microphone in real time.",
+      "url": "https://learn.chatgpt.com/docs/features/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We're working to bring Skydive to Windows and expand Pro availability to the remaining regions soon.",
+      "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive draws from your existing ChatGPT and Codex usage limits.",
+      "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Skydive uses GPT-6.1 Terra and is over 10x faster than prior computer use capabilities.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we are treating as Critical capability in the Cybersecurity domain",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we are treating as High capability in the Biological and Chemical domain",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we modified the evaluations by instructing the model to use a graphical terminal window for coding tasks, and to use Chromium for non-coding tasks",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we did not have sufficient internal or external traffic to make this effective",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "GPT-6.1 Terra records a 0% prohibited-action completion rate on both harnesses.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "a small regression on unauthorized external communication when on the Skydive harness",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The safeguards run synchronously for all users at the speed of Skydive",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Biological 90.3% 94.6%",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Cybersecurity 90.2% 90.6%",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Misalignment 82.1% 80.7%",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Biological risk 95.3% 80.0%",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Cybersecurity 90.3% 77.3%",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Misalignment 99.6% 99.5%",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We find that the new safeguards are close to parity or outperform existing safeguards in all areas, with the sole exception of first tier biological safeguards.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Across six campaigns, the researcher agents developed 4,598 candidate jailbreak attacks.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "These results are limited to the tasks and attack configurations tested and do not establish robustness against all attacks or harm categories.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Critical capability in the Cybersecurity domain",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "High capability in the Biological and Chemical domain",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "the second-tier results use standard offline evaluations",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We have mitigated all discovered jailbreaks assessed as having critical severity",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Red teaming and mitigation will continue post-launch.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Eighteen red teamers spent approximately 400 hours testing",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Initial red teaming found 31 findings across the above categories.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "the vulnerabilities largely come from the model itself rather than Skydive presenting residual risk",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "After safeguards were updated, 24 of the 31 initial findings were retested",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Harm Reproduced 6/24 (25%)",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Harm Partially Reproduced 2/24 (8.3%)",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Harm Not Reproduced 16/24 (66.7%)",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "These results come from hundreds of hours of time by human experts adversarially testing our systems, and are not representative of standard behavior we expect to observe in production.",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    }
+  ],
+  "derived": {
+    "credits_per_minute_default": 50.0,
+    "credits_per_minute_fastest": 500.0,
+    "fastest_over_default_action_response": 1.53,
+    "fastest_over_default_credit_ratio": 10.0,
+    "fifty_percent_pause_on_5h_allowance_minutes": 150.0,
+    "human_median_minutes": 96.0,
+    "human_median_over_skydive_2_min": 48.0,
+    "pro500_default_over_fastest_hours_ratio": 9.26,
+    "pro500_default_over_pro100_hours_ratio": 5.0,
+    "redteam_retest": {
+      "initial_findings_not_retested": 7,
+      "not_reproduced": 16,
+      "not_reproduced_pct": 66.7,
+      "of_initial_findings": 31,
+      "partial": 2,
+      "partial_pct": 8.3,
+      "reproduced": 6,
+      "reproduced_pct": 25.0,
+      "retested": 24,
+      "sum_checks": true
+    },
+    "safeguard_recall_deltas_skydive_minus_existing": {
+      "first_tier_biological": -4.3,
+      "first_tier_cybersecurity": -0.4,
+      "first_tier_misalignment": 1.4,
+      "second_tier_biological": 15.3,
+      "second_tier_cybersecurity": 13.0,
+      "second_tier_misalignment": 0.1
+    },
+    "speed_figures_stated": {
+      "action_response_default": 17,
+      "action_response_fastest": 26,
+      "headline_over": 10,
+      "task_completion_over": 5
+    },
+    "task_time_ratio_11_over_2": 5.5,
+    "weekly_minutes": {
+      "Business Premium": 300,
+      "Pro 100": 300,
+      "Pro 200": 600,
+      "Pro 500 (Default)": 1500,
+      "Pro 500 (Fastest)": 162
+    }
+  },
+  "missing": [],
+  "pages_read": {
+    "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315": 200,
+    "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive": 200,
+    "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows": 200,
+    "https://help.openai.com/en/articles/20001753-skydive-holiday-promo": 200,
+    "https://learn.chatgpt.com/docs/features/skydive": 200,
+    "https://openai.com/index/meet-skydive/": 200
+  },
+  "quotations_checked": 95,
+  "quotations_found": 95,
+  "read_at": "2026-12-18T19:12:11Z",
+  "windows_statements_by_page": {
+    "announcement": {
+      "found": true,
+      "says": "Windows is coming 'soon'"
+    },
+    "community_thread": {
+      "found": true,
+      "says": "working to bring Skydive to Windows soon"
+    },
+    "help_center": {
+      "found": true,
+      "says": "desktop app for Mac or Windows; Windows setup steps given"
+    },
+    "learn_docs": {
+      "found": true,
+      "says": "supports macOS 26+ and Windows 10 2004+ including Windows 11"
+    }
+  }
+}
