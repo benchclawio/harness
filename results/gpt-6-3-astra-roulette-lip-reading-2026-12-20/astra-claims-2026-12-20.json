@@ -1,0 +1,321 @@
+{
+  "checks": [
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "And for the first time, Astra can perceive motion and sound directly.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "GPT-6.3 Astra can process sound directly as tokens, much as it does text and images",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "We gave GPT-6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball's path in three dimensions",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "from lip sync to speaker attribution and camera-motion analysis",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "simply drop in a video or audio recording and ask Astra a question about it",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Attach an MP4 or WebM video that you have permission to share. The file can be up to 512 MB.",
+      "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Check important details against the original recording.",
+      "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Answers, timestamps, speech recognition, and speaker identification can be incomplete or inaccurate.",
+      "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Video Understanding may inspect only parts of a recording. It can miss brief events, fast motion, or small text.",
+      "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "A video without an audio track can still be analyzed visually.",
+      "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Do not assume the whole clip was analyzed.",
+      "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Video Understanding is unavailable in Temporary Chat",
+      "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Answers can miss quiet sounds or overlapping speech, and estimates about timing or who is speaking can be inaccurate.",
+      "url": "https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Predicting the outcome of roulette",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "successfully predict the half of the wheel in which the ball would stop in 13 of 22 trials (random with p<0.15)",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "700 trials of our automated image recognition software used to predict the outcome of independent spins of a roulette wheel",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "In all our trials we use a regulation casino-grade roulette wheel",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "mechanical count of rotation of the ball and the wheel",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we conduct only limited experiments with this apparatus",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "we are more interested in determining how much of an edge can be achieved under ideal conditions",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "A determined gambler could certainly extend this analysis with a more substantial data set relating to their particular wheel of interest.",
+      "url": "https://arxiv.org/html/1204.6412v2"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "I do not have access to GPT-6.3 Astra, so none of this is my own test. Every result below is what the person who ran it reported.",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Lip reading did badly in the one blind test I found, about one phrase in three, and the roulette claims have not held up.",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "It got about one phrase in three right overall.",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "For the speaker on screen in his clip it managed 2 of 12.",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Note Adobe's wording. It says lip sync, which means checking that mouths match the sound.",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Nothing on OpenAI's page claims lip reading, which is working out the words with no sound at all.",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "reported 0 correct out of 16 spins",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "bets are closed early, modern wheels are built to defeat timing tricks, and filming or devices at the table are banned, often as a crime",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "used an animation that repeated the same spin every time, so Astra only had to learn the pattern",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "The clip of Astra naming a die hidden under a cup has been reposted by big accounts, but the reposts I found describe it as unverified",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Astra had ten guesses per video and found the real code in four of the five.",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    },
+    {
+      "found": true,
+      "http_status": 200,
+      "phrase": "Nobody can check those against what was really said",
+      "url": "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026"
+    }
+  ],
+  "derived": {
+    "chance_10_or_more_exact_hits_in_100_random_spins_pct": 0.0393,
+    "chance_15_or_more_exact_hits_in_100_random_spins_pct": 8.66e-06,
+    "chance_at_least_one_exact_hit_in_25_random_guesses_pct": 49.6,
+    "chance_exact_number_one_spin_pct": 2.7,
+    "chance_three_adjacent_pockets_one_spin_pct": 8.11,
+    "expected_exact_hits_in_100_spins": 2.7,
+    "house_edge_single_number_european_pct": 2.7,
+    "openai_claims_about_lip_reading": "none: see openai_page_mentions",
+    "paper_half_wheel_hits": {
+      "binomial_tail_13_or_more_of_22_at_p_half_pct": 26.2,
+      "expected_return_formula_36_over_18_times_13_over_22_minus_1_pct": 18.2,
+      "hit_rate_pct": 59.1,
+      "hits": 13,
+      "paper_states_random_p_below": 0.15,
+      "trials": 22
+    },
+    "rebuild_0_of_16": {
+      "chance_of_zero_hits_if_guessing_pct": 64.5,
+      "random_expected_exact_hits": 0.43,
+      "spins": 16
+    },
+    "reported_by_pillitteri_not_machine_checked": {
+      "astra_alone_pct_computed": 8.2,
+      "astra_alone_pct_reported": 8.2,
+      "astra_alone_words_correct_reported": 15,
+      "guizang_40_of_90_characters_pct": 44.4,
+      "volkov_reference_words": 184,
+      "with_four_models": {
+        "accuracy_counting_wrong_skipped_and_made_up_pct": 71.7,
+        "made_up": 3,
+        "pct_reported": 71.7,
+        "right": 135,
+        "share_right_pct": 73.4,
+        "skipped": 28,
+        "sums_to_reference": true,
+        "wrong": 21
+      }
+    },
+    "roulette_pockets": 37
+  },
+  "missing": [],
+  "openai_page_mentions": {
+    "https://deploymentsafety.openai.com/gpt-6-3-astra": {
+      "characters_read": 210574,
+      "lip_reading": 0,
+      "lip_sync": 0,
+      "page_http_status": 200,
+      "roulette": 0
+    },
+    "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding": {
+      "characters_read": 5063,
+      "lip_reading": 0,
+      "lip_sync": 0,
+      "page_http_status": 200,
+      "roulette": 0
+    },
+    "https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding": {
+      "characters_read": 3248,
+      "lip_reading": 0,
+      "lip_sync": 0,
+      "page_http_status": 200,
+      "roulette": 0
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra/": {
+      "characters_read": 17301,
+      "lip_reading": 0,
+      "lip_sync": 1,
+      "page_http_status": 200,
+      "roulette": 0
+    }
+  },
+  "pages_read": {
+    "https://arxiv.org/html/1204.6412v2": 200,
+    "https://deploymentsafety.openai.com/gpt-6-3-astra": 200,
+    "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding": 200,
+    "https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding": 200,
+    "https://openai.com/index/introducing-gpt-6-3-astra/": 200,
+    "https://spectrumailab.com/blog/gpt-6-3-astra-capabilities-2026": 200
+  },
+  "quotations_checked": 39,
+  "quotations_found": 39,
+  "read_at": "2026-12-20T08:51:35Z"
+}
